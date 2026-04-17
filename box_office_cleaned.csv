@@ -1,0 +1,501 @@
+﻿movie_id,title,genre,budget_million,runtime_min,release_month,lead_actor_popularity,director_experience,num_screens,marketing_budget_million,sequel,rating_G_PG_PG13_R,box_office_million
+1,Action Hero,Action,150,120,6,9,8,3500,50,1,PG13,450
+2,Love Story,Romance,30,105,2,6,5,1500,10,0,PG13,85
+3,Haunted House,Horror,20,95,10,5,4,1200,8,0,R,60
+4,Galaxy Wars 2,SciFi,200,145,5,10,10,4000,80,1,PG13,620
+5,Funny Business,Comedy,40,100,7,7,6,2000,15,0,PG13,110
+6,Crime Boss,Thriller,60,130,9,8,7,2500,20,0,R,175
+7,Kids Adventure,Animation,90,95,12,8,9,3000,40,0,G,310
+8,Historical Drama,Drama,70,155,3,7,8,1800,25,0,PG,95
+9,Spy Mission 3,Action,180,135,7,9,9,3800,70,1,PG13,520
+10,Romantic Comedy,Comedy,35,98,2,6,5,1600,12,0,PG13,95
+11,Dark Knight 2,Action,220,148,6,10,10,4500,100,1,PG13,700
+12,Space Odyssey,SciFi,130,140,11,8,8,2800,45,0,PG13,310
+13,The Haunting,Horror,25,102,10,6,5,1300,9,0,R,72
+14,Family Fun,Animation,80,88,7,7,8,2600,35,0,G,280
+15,True Love,Romance,28,108,2,5,4,1200,8,0,PG13,70
+16,Detective Story,Thriller,55,125,9,8,7,2200,18,0,R,155
+17,Jungle Book 2,Animation,110,92,6,9,9,3200,50,1,G,380
+18,War Heroes,Drama,85,165,11,7,8,2000,30,0,R,140
+19,Comedy Night,Comedy,30,95,8,6,5,1400,10,0,PG13,82
+20,Super Villain,Action,160,132,5,9,8,3600,60,0,PG13,430
+21,Love in Paris,Romance,32,112,2,7,5,1400,11,0,PG13,90
+22,Zombie Attack,Horror,22,98,10,5,4,1100,7,0,R,55
+23,Robo Wars,SciFi,175,138,7,9,9,3700,75,0,PG13,490
+24,Laugh Out Loud,Comedy,45,102,7,7,6,2100,16,0,PG13,118
+25,Underworld 4,Thriller,65,128,9,8,7,2400,22,1,R,180
+26,Toy Planet,Animation,100,90,6,8,9,3100,45,0,G,340
+27,Ocean's 10,Thriller,70,118,8,9,8,2700,28,1,PG13,210
+28,Alien Invasion,SciFi,140,142,5,8,8,3000,55,0,PG13,370
+29,The Breakup,Romance,25,100,2,6,4,1100,7,0,PG13,65
+30,Action Unlimited,Action,155,128,6,9,8,3600,62,0,PG13,440
+31,Scary Nights,Horror,18,90,10,5,3,1000,6,0,R,45
+32,Galactic Heroes,SciFi,190,150,5,10,10,4000,85,1,PG13,580
+33,Animated Tales,Animation,75,85,12,7,8,2500,30,0,G,260
+34,Drama Queen,Drama,50,140,3,7,7,1600,18,0,PG,80
+35,Mission Ultra,Action,170,136,7,9,9,3800,68,1,PG13,510
+36,Romantic Rain,Romance,30,105,2,6,5,1300,9,0,PG13,78
+37,Terror Night,Horror,23,96,10,5,4,1150,8,0,R,58
+38,Time Travel,SciFi,145,144,5,8,8,3100,60,0,PG13,390
+39,Funny Times,Comedy,38,98,7,7,6,1900,13,0,PG13,100
+40,Dark Secrets,Thriller,58,122,9,8,7,2300,19,0,R,160
+41,Paws and Claws,Animation,85,88,6,8,8,2800,38,0,G,295
+42,Epic Battle,Action,200,140,6,10,10,4200,90,1,PG13,650
+43,Sweet Romance,Romance,28,103,2,6,4,1200,8,0,PG13,72
+44,Paranormal,Horror,20,92,10,5,3,1050,6,0,R,48
+45,Star Rangers,SciFi,165,145,5,9,9,3500,70,0,PG13,460
+46,Cartoon Chaos,Animation,70,83,7,7,8,2400,28,0,G,240
+47,The Heist,Thriller,62,125,9,8,7,2500,21,0,R,170
+48,Summer Comedy,Comedy,42,100,7,7,6,2000,14,0,PG13,112
+49,Apocalypse Now,SciFi,185,148,5,9,9,3900,80,0,PG13,540
+50,Action Extreme,Action,145,125,6,8,8,3400,55,0,PG13,410
+51,Winter Love,Romance,26,100,12,6,4,1150,7,0,PG13,68
+52,Ghost Town,Horror,21,94,10,5,4,1100,7,0,R,52
+53,Future World,SciFi,155,142,5,8,8,3200,65,0,PG13,420
+54,Magic Forest,Animation,90,90,6,8,9,2900,40,0,G,315
+55,Classic Drama,Drama,65,150,3,7,7,1700,22,0,PG,92
+56,Ninja Warriors,Action,165,130,6,9,8,3700,65,0,PG13,480
+57,Forever Love,Romance,29,106,2,6,5,1250,8,0,PG13,75
+58,Cursed Land,Horror,24,97,10,5,4,1200,8,0,R,62
+59,Robot Nation,SciFi,170,143,5,9,9,3600,72,0,PG13,470
+60,Silly Adventure,Animation,78,86,12,7,8,2600,32,0,G,268
+61,Cat and Mouse,Comedy,36,97,7,6,5,1700,11,0,PG13,88
+62,Shadow Games,Thriller,60,126,9,8,7,2350,20,0,R,165
+63,Mars Mission,SciFi,160,146,5,8,8,3300,67,0,PG13,435
+64,Party Animals,Comedy,44,101,7,7,6,2050,15,0,PG13,115
+65,Dark Forces,Action,175,133,6,9,8,3750,72,0,PG13,500
+66,Princess Castle,Animation,95,91,6,8,9,3000,42,0,G,325
+67,The Contract,Thriller,63,124,9,8,7,2450,21,0,R,168
+68,Spring Fling,Romance,27,104,4,6,4,1180,8,0,PG13,71
+69,Creature Feature,Horror,19,91,10,5,3,1020,6,0,R,46
+70,Cyber Storm,SciFi,168,144,5,9,9,3550,71,0,PG13,465
+71,Laugh Factory,Comedy,39,99,7,7,6,1950,13,0,PG13,102
+72,Epic Journey,Action,158,127,6,9,8,3550,61,0,PG13,445
+73,Moonlight Romance,Romance,31,107,2,6,5,1280,9,0,PG13,80
+74,Wicked Spirits,Horror,22,95,10,5,4,1130,7,0,R,56
+75,Quantum Leap,SciFi,162,143,5,8,8,3250,66,0,PG13,428
+76,Dino Park 2,Animation,105,93,6,9,9,3150,48,1,G,355
+77,Smart Crimes,Thriller,57,123,9,8,7,2280,19,0,R,158
+78,Comic Relief,Comedy,41,100,7,7,6,1980,14,0,PG13,108
+79,Blaze of Glory,Action,148,124,6,8,8,3450,57,0,PG13,415
+80,Autumn Love,Romance,27,103,11,6,4,1170,8,0,PG13,69
+81,Blood Moon,Horror,23,96,10,5,4,1160,8,0,R,59
+82,Neon City,SciFi,152,141,5,8,8,3150,63,0,PG13,405
+83,Laugh Track,Comedy,37,98,7,6,5,1850,12,0,PG13,95
+84,Iron Fist,Action,162,131,6,9,8,3650,64,0,PG13,455
+85,Coastal Love,Romance,28,105,4,6,5,1220,8,0,PG13,73
+86,Nightmare Chase,Horror,21,93,10,5,3,1080,7,0,R,50
+87,Stellar Quest,SciFi,158,144,5,8,8,3300,66,0,PG13,425
+88,Wonder Tots,Animation,82,87,6,7,8,2650,34,0,G,275
+89,Conspiracy,Thriller,61,127,9,8,7,2400,20,0,R,163
+90,Summer Laughs,Comedy,43,101,7,7,6,2020,15,0,PG13,113
+91,High Speed,Action,152,126,6,8,8,3500,59,0,PG13,425
+92,Desert Love,Romance,26,102,8,6,4,1160,7,0,PG13,66
+93,Evil Shadows,Horror,20,93,10,5,3,1040,6,0,R,47
+94,Deep Space,SciFi,163,145,5,8,8,3300,67,0,PG13,432
+95,Magic Bugs,Animation,76,84,7,7,8,2500,30,0,G,255
+96,Bank Job,Thriller,59,124,9,8,7,2350,20,0,R,162
+97,Joke Machine,Comedy,40,99,7,7,6,1970,13,0,PG13,105
+98,Final Stand,Action,168,132,6,9,8,3700,66,0,PG13,490
+99,Island Romance,Romance,29,106,8,6,5,1240,8,0,PG13,76
+100,Galactic War 3,SciFi,210,152,5,10,10,4100,88,1,PG13,610
+101,Paris Nights,Romance,26,103,8,5,4,1115,7,0,PG13,55
+102,Code Red,Action,150,125,6,7,7,3530,58,0,PG13,442
+103,Laugh Riot,Comedy,39,97,7,5,5,1737,11,0,PG13,79
+104,Hearts Apart,Romance,28,98,2,6,4,1157,8,0,PG13,66
+105,Zero Hour,Action,177,134,6,8,8,3754,72,0,PG13,481
+106,Spring Fling,Romance,28,106,2,5,5,1265,8,0,PG13,79
+107,The Gag Reel,Comedy,44,98,7,7,5,1999,12,0,PG13,107
+108,Starlight Odyssey,SciFi,185,150,5,9,9,3852,87,1,PG13,581
+109,Animal Parade,Animation,102,91,6,8,8,3220,44,0,G,346
+110,Enchanted Forest,Animation,65,81,7,7,8,2376,31,0,G,242
+111,The Laugh Track,Comedy,36,98,7,7,5,1926,14,0,PG13,99
+112,Toy Kingdom,Animation,74,82,7,7,8,2505,31,0,G,254
+113,Forever Yours,Romance,25,102,4,6,3,1138,5,0,PG13,82
+114,The Contract,Thriller,61,124,9,8,6,2317,19,0,R,169
+115,Classic Drama,Drama,68,154,3,6,8,1823,27,0,PG,101
+116,Dead Silence,Horror,21,94,10,4,4,1250,10,0,R,60
+117,Cartoon Carnival,Animation,76,82,7,6,7,2472,27,0,G,248
+118,Fantasy Friends,Animation,99,91,6,7,8,3063,46,0,G,340
+119,Colorful World,Animation,97,90,6,8,9,2926,39,0,G,326
+120,Dreamland Adventures,Animation,68,82,7,7,8,2402,27,0,G,247
+121,Broken Vows,Drama,63,150,3,7,6,1841,22,0,PG,70
+122,Shadow Ops,Action,163,126,6,9,8,3497,62,0,PG13,451
+123,No Way Out,Thriller,56,124,9,8,7,2179,19,0,R,158
+124,Urban Siege,Action,143,125,6,8,7,3550,55,0,PG13,421
+125,Battlefront Legacy,Action,174,133,6,9,7,3796,72,0,PG13,490
+126,Terminal Force,Action,149,125,6,7,8,3411,56,0,PG13,402
+127,Joke Machine,Comedy,40,100,7,7,5,1949,15,0,PG13,124
+128,Haunted Whispers,Horror,27,93,10,5,2,1052,5,0,R,39
+129,Silent Pursuit,Thriller,61,125,9,7,7,2402,21,0,R,169
+130,Final Hour,Thriller,60,123,9,8,6,2420,16,0,R,176
+131,True Devotion,Romance,23,102,11,5,4,1238,4,0,PG13,60
+132,Dark Matter,SciFi,208,153,5,9,9,4138,87,1,PG13,612
+133,Moonlight Serenade,Romance,24,103,11,6,4,1257,8,0,PG13,56
+134,Final Reckoning,Action,201,140,6,10,9,4294,90,1,PG13,658
+135,Cosmic Drift,SciFi,162,144,5,8,8,3223,65,0,PG13,418
+136,Silly Situations,Comedy,43,102,7,7,5,2126,14,0,PG13,100
+137,Winter Hearts,Romance,30,109,2,5,4,1184,6,0,PG13,77
+138,Warpath,Action,172,132,6,9,8,3735,72,0,PG13,514
+139,Endless Embrace,Romance,25,102,2,6,3,1264,7,0,PG13,76
+140,Blood Moon,Horror,22,97,10,4,4,1193,5,0,R,56
+141,Banana Split,Comedy,32,94,8,6,5,1487,10,0,PG13,89
+142,Nightmare Chase,Horror,21,94,10,5,3,1076,5,0,R,59
+143,Smart Crimes,Thriller,66,127,9,7,6,2295,18,0,R,159
+144,Autumn Embrace,Romance,24,106,11,6,4,1127,7,0,PG13,56
+145,Infinite Realms,SciFi,169,144,5,8,9,3637,73,0,PG13,443
+146,Bubble Trouble,Animation,85,86,12,6,8,2583,32,0,G,271
+147,Crimson Strike,Action,146,119,6,9,7,3469,51,1,PG13,439
+148,The Heist,Thriller,57,120,9,8,7,2374,21,0,R,173
+149,Pixie Parade,Animation,77,89,7,7,8,2629,34,0,G,277
+150,Blackout,Thriller,63,124,9,8,7,2503,20,0,R,154
+151,Seasons of Us,Romance,25,109,2,4,4,1208,5,0,PG13,68
+152,Love's Promise,Romance,27,106,4,6,5,1198,7,0,PG13,87
+153,Iron Vengeance,Action,176,133,7,9,9,3760,70,1,PG13,508
+154,The Informant,Thriller,55,123,9,7,6,2413,20,0,R,171
+155,Loving Again,Romance,28,104,4,5,4,1082,9,0,PG13,69
+156,Happy Tails,Animation,87,86,6,6,8,2575,32,0,G,264
+157,The Hollow,Horror,20,93,10,4,3,1040,5,0,R,56
+158,Steel Horizon,Action,165,130,6,8,8,3701,65,0,PG13,490
+159,Deadlock,Action,166,129,6,9,8,3721,64,0,PG13,455
+160,Beyond the Stars,SciFi,178,139,7,8,9,3732,76,0,PG13,487
+161,Edge of Fear,Thriller,58,123,9,8,6,2213,18,0,R,160
+162,Vortex Strike,Action,174,133,6,8,7,3782,71,0,PG13,491
+163,The Forgotten,Horror,24,90,10,5,3,979,5,0,R,34
+164,Terror Night,Horror,23,94,10,4,4,1193,8,0,R,43
+165,The Possession,Horror,21,97,10,4,3,1133,7,0,R,48
+166,Silent Bonds,Drama,79,165,11,6,8,2022,31,0,R,134
+167,The Haunting,Horror,24,96,10,5,4,1207,6,0,R,56
+168,Hilarious Times,Comedy,35,98,7,5,5,1905,10,0,PG13,90
+169,Dark Corners,Horror,20,94,10,4,4,1195,9,0,R,59
+170,Rainbow Quest,Animation,81,86,6,7,8,2606,34,0,G,281
+171,Blazing Fury,Action,148,123,6,8,7,3396,57,0,PG13,403
+172,Iron Dominion,Action,137,123,6,8,8,3315,55,0,PG13,405
+173,Magic Meadow,Animation,90,90,6,8,8,2927,40,0,G,314
+174,Crimson Strike,Action,158,127,6,9,7,3564,62,0,PG13,446
+175,Evil Shadows,Horror,14,92,10,5,2,1057,8,0,R,51
+176,Tiny Heroes,Animation,75,84,12,7,7,2549,30,0,G,262
+177,Time Spiral,SciFi,184,148,5,9,8,3924,81,0,PG13,534
+178,Warpath,Action,149,123,6,8,7,3470,52,0,PG13,413
+179,Midnight Fear,Horror,23,93,10,5,3,1107,7,0,R,45
+180,Terminal Force,Action,156,125,6,8,8,3499,57,0,PG13,440
+181,Crimson Eyes,Horror,14,93,10,5,4,1165,8,0,R,66
+182,Cursed Ground,Horror,17,90,10,4,3,885,8,0,R,28
+183,Battlefront Legacy,Action,162,132,5,9,7,3621,58,0,PG13,437
+184,Dark Secrets,Thriller,54,124,9,7,7,2159,18,0,R,163
+185,Party Crashers,Comedy,29,95,8,5,5,1316,10,0,PG13,92
+186,The Last Letter,Romance,27,103,2,6,4,1195,7,0,PG13,56
+187,Jungle Jamboree,Animation,105,92,6,9,9,3137,47,1,G,349
+188,Deadly Intent,Thriller,61,130,9,8,6,2518,20,0,R,161
+189,Velvet Skies,Romance,22,100,12,5,3,1145,7,0,PG13,62
+190,Whispering Walls,Horror,20,102,10,5,5,1349,9,0,R,76
+191,Office Shenanigans,Comedy,42,99,7,6,5,1957,16,0,PG13,116
+192,Whispering Walls,Horror,21,89,10,5,3,986,6,0,R,44
+193,Whispers of Love,Romance,29,104,2,6,3,1108,7,0,PG13,70
+194,The Singularity,SciFi,152,141,5,8,8,3177,61,0,PG13,416
+195,Paris Nights,Romance,26,102,11,6,3,1172,7,0,PG13,76
+196,Wonder Tots,Animation,97,89,6,8,9,3110,41,0,G,350
+197,Chrono Nexus,SciFi,155,143,5,7,7,3245,65,0,PG13,418
+198,Galactic Frontiers,SciFi,132,141,11,7,7,2786,45,0,PG13,306
+199,Dead Silence,Horror,26,102,10,6,4,1354,8,0,R,73
+200,Haunted Whispers,Horror,20,89,10,4,3,906,8,0,R,42
+201,Twilight Chase,Thriller,60,120,9,7,6,2314,17,0,R,151
+202,The Possession,Horror,22,93,10,4,4,1133,5,0,R,55
+203,Colorful World,Animation,81,87,6,7,8,2654,35,0,G,271
+204,Quantum Rift,SciFi,164,143,5,8,8,3559,71,0,PG13,479
+205,Crimson Strike,Action,169,135,7,8,8,3793,67,1,PG13,488
+206,Crimson Strike,Action,145,124,6,7,8,3442,58,0,PG13,410
+207,Alien Protocol,SciFi,124,140,11,7,7,2882,44,0,PG13,296
+208,Comic Storm,Comedy,34,97,7,7,6,2060,12,0,PG13,83
+209,Tiny Heroes,Animation,81,88,7,7,7,2573,34,0,G,284
+210,Happy Tails,Animation,116,91,6,9,8,3093,51,1,G,378
+211,Deadlock,Action,147,126,6,8,7,3439,57,0,PG13,419
+212,The Interrogation,Thriller,52,124,9,8,6,2211,19,0,R,161
+213,The Mole,Thriller,55,125,9,8,7,2379,21,0,R,167
+214,Starfall Dominion,SciFi,187,150,5,8,9,3843,79,0,PG13,524
+215,True Devotion,Romance,31,105,2,6,5,1604,8,0,PG13,89
+216,Stand-Up Life,Comedy,39,99,7,6,5,2170,17,0,PG13,120
+217,Happy Tails,Animation,79,86,6,6,7,2562,34,0,G,266
+218,Midnight Fear,Horror,26,97,10,5,3,1103,5,0,R,70
+219,Nova Core,SciFi,130,140,11,8,8,2845,44,0,PG13,321
+220,Dark Corners,Horror,21,98,10,4,3,1051,4,0,R,43
+221,Jungle Jamboree,Animation,70,84,12,7,8,2487,29,0,G,267
+222,Colorful World,Animation,84,86,7,6,8,2602,32,0,G,275
+223,Winter Hearts,Romance,25,102,11,6,3,1226,6,0,PG13,62
+224,Nebula Wars,SciFi,149,139,5,7,8,3107,63,0,PG13,410
+225,The Hollow,Horror,19,91,10,4,2,1102,8,0,R,52
+226,Midnight Fear,Horror,19,97,10,4,4,1145,9,0,R,52
+227,Jungle Jamboree,Animation,80,88,7,7,7,2586,36,0,G,275
+228,Code Red,Action,158,132,5,9,8,3550,56,0,PG13,422
+229,Colorful World,Animation,91,95,12,7,9,2905,40,0,G,316
+230,The Possession,Horror,20,91,10,4,2,1128,10,0,R,58
+231,Witty Affairs,Comedy,33,97,8,6,4,1379,10,0,PG13,61
+232,Urban Siege,Action,158,125,6,8,7,3481,59,0,PG13,438
+233,Shadow Ops,Action,166,133,6,9,8,3697,66,0,PG13,510
+234,Loving Again,Romance,24,103,4,6,4,1169,8,0,PG13,73
+235,Celestial Voyage,SciFi,164,147,5,9,9,3441,68,0,PG13,468
+236,Alien Protocol,SciFi,161,145,5,8,7,3286,65,0,PG13,425
+237,Beyond the Stars,SciFi,144,141,5,8,8,3167,63,0,PG13,405
+238,Shadow Games,Thriller,61,124,9,8,6,2260,16,0,R,163
+239,Seasons of Us,Romance,29,103,4,5,4,1170,6,0,PG13,76
+240,Crimson Strike,Action,144,124,6,7,8,3409,56,0,PG13,425
+241,Toy Kingdom,Animation,91,92,12,8,8,3003,39,0,G,314
+242,Whispering Walls,Horror,23,103,10,6,5,1360,10,0,R,73
+243,Dead Silence,Horror,21,90,10,4,3,1066,6,0,R,43
+244,Paris Nights,Romance,32,105,2,5,5,1250,9,0,PG13,67
+245,The Interrogation,Thriller,54,122,9,8,7,2276,19,0,R,159
+246,True Devotion,Romance,23,106,8,5,4,1219,8,0,PG13,71
+247,Fantasy Friends,Animation,76,87,7,6,8,2629,34,0,G,284
+248,Zero Hour,Action,152,126,6,8,8,3618,56,0,PG13,420
+249,Cursed Ground,Horror,19,96,10,4,3,1053,6,0,R,47
+250,The Pranksters,Comedy,45,100,7,6,5,1981,14,0,PG13,107
+251,Wonder Tots,Animation,81,89,7,7,7,2602,34,0,G,292
+252,Midnight Fear,Horror,19,90,10,4,3,943,6,0,R,46
+253,Velvet Skies,Romance,28,106,2,5,4,1110,8,0,PG13,76
+254,The Mole,Thriller,60,126,9,7,7,2286,19,0,R,173
+255,Moonlight Serenade,Romance,30,101,2,6,3,1211,7,0,PG13,75
+256,Animal Parade,Animation,94,89,6,8,9,3083,42,0,G,324
+257,Nova Core,SciFi,166,143,5,8,9,3627,68,0,PG13,470
+258,Battlefront Legacy,Action,220,147,6,10,10,4458,100,1,PG13,706
+259,Deadlock,Action,177,134,7,9,8,3744,68,1,PG13,524
+260,Wonder Tots,Animation,81,88,6,8,7,2710,40,0,G,300
+261,Dark Corners,Horror,24,103,10,6,5,1218,10,0,R,64
+262,Funny Business,Comedy,38,98,7,6,5,1884,9,0,PG13,103
+263,Autumn Embrace,Romance,29,102,2,5,3,1199,8,0,PG13,81
+264,Love's Promise,Romance,29,104,2,5,4,1476,10,0,PG13,97
+265,Velvet Skies,Romance,21,101,2,5,4,1124,6,0,PG13,60
+266,Quantum Rift,SciFi,158,145,5,9,9,3446,68,0,PG13,464
+267,Happy Tails,Animation,70,84,7,6,8,2475,31,0,G,252
+268,The Heist,Thriller,65,123,9,8,7,2431,20,0,R,169
+269,Blazing Fury,Action,152,126,6,8,8,3559,61,0,PG13,444
+270,Beyond the Stars,SciFi,148,143,5,7,8,3069,60,0,PG13,388
+271,Toy Kingdom,Animation,87,90,6,8,9,2965,39,0,G,323
+272,The Last Letter,Romance,27,105,8,5,4,1359,8,0,PG13,75
+273,Enchanted Forest,Animation,72,87,12,6,8,2493,29,0,G,268
+274,Love's Promise,Romance,23,100,2,6,4,1124,6,0,PG13,70
+275,Forever Yours,Romance,24,101,12,6,4,1079,6,0,PG13,70
+276,Starlight Odyssey,SciFi,156,143,5,8,7,3073,65,0,PG13,433
+277,Cursed Ground,Horror,19,94,10,5,3,1208,8,0,R,57
+278,Cursed Ground,Horror,18,95,10,4,3,1148,6,0,R,56
+279,Smart Crimes,Thriller,57,124,9,8,7,2264,18,0,R,159
+280,Haunted Whispers,Horror,22,91,10,5,2,1040,5,0,R,27
+281,Toy Kingdom,Animation,75,85,7,6,7,2555,28,0,G,257
+282,Beyond the Stars,SciFi,170,142,5,9,9,3646,73,0,PG13,459
+283,Dark Corners,Horror,18,92,10,5,4,1070,5,0,R,35
+284,Toy Kingdom,Animation,80,87,7,6,7,2592,34,0,G,280
+285,Blood Moon,Horror,22,96,10,5,4,1122,8,0,R,47
+286,Shadow Ops,Action,153,124,6,7,8,3477,55,0,PG13,426
+287,Quantum Rift,SciFi,160,144,5,8,7,3310,63,0,PG13,427
+288,Whispers of Love,Romance,24,99,2,5,4,1045,6,0,PG13,62
+289,Alien Protocol,SciFi,148,141,5,7,8,3087,64,0,PG13,414
+290,Steel Horizon,Action,145,124,6,8,8,3412,58,0,PG13,414
+291,Endless Embrace,Romance,29,108,2,5,5,1225,8,0,PG13,74
+292,Wonder Tots,Animation,104,94,6,8,9,3152,49,1,G,379
+293,True Devotion,Romance,26,106,4,5,5,1188,9,0,PG13,69
+294,Clown Town,Comedy,40,102,7,6,6,1961,14,0,PG13,119
+295,Starfall Dominion,SciFi,157,141,5,8,8,3234,67,0,PG13,412
+296,Winter Hearts,Romance,25,101,8,6,3,1100,5,0,PG13,64
+297,Dark Corners,Horror,23,93,10,5,3,1118,4,0,R,44
+298,Evil Shadows,Horror,25,91,10,4,2,1068,4,0,R,35
+299,Royal Court,Drama,84,166,11,6,8,2008,28,0,R,132
+300,The Long Road,Drama,77,164,11,6,7,2050,28,0,R,139
+301,Dead Silence,Horror,22,93,10,4,4,1121,8,0,R,58
+302,Smart Crimes,Thriller,60,126,9,7,7,2334,22,0,R,153
+303,Hearts Apart,Romance,30,104,2,5,4,1345,9,0,PG13,76
+304,Crimson Strike,Action,158,130,6,9,8,3614,64,0,PG13,451
+305,Steel Horizon,Action,144,125,6,8,8,3423,55,0,PG13,420
+306,Beyond the Stars,SciFi,155,143,5,7,7,3107,64,0,PG13,418
+307,Joke Machine,Comedy,40,98,7,7,6,1942,11,0,PG13,90
+308,Blazing Fury,Action,164,130,6,8,7,3720,62,0,PG13,478
+309,Twilight Chase,Thriller,57,127,9,7,6,2494,19,0,R,152
+310,Dark Matter,SciFi,159,142,5,8,7,3419,65,0,PG13,432
+311,Galactic Frontiers,SciFi,145,143,5,7,7,3167,58,0,PG13,386
+312,Winter Hearts,Romance,34,108,2,5,4,1203,7,0,PG13,82
+313,Urban Siege,Action,152,126,6,8,8,3565,63,0,PG13,459
+314,Enchanted Forest,Animation,85,88,6,7,7,2653,31,0,G,261
+315,Cartoon Carnival,Animation,96,91,6,8,8,3063,44,0,G,349
+316,Midnight Fear,Horror,25,96,10,5,4,1055,6,0,R,52
+317,The Pranksters,Comedy,42,100,7,7,5,2018,17,0,PG13,120
+318,Happy Tails,Animation,97,91,6,8,9,2910,40,0,G,307
+319,Haunted Whispers,Horror,15,90,10,5,3,1046,8,0,R,36
+320,The Journey,Drama,67,151,3,6,7,1707,21,0,PG,105
+321,Magic Meadow,Animation,75,82,7,6,8,2362,28,0,G,255
+322,Final Reckoning,Action,173,135,7,9,9,3828,68,1,PG13,518
+323,The Laugh Track,Comedy,41,101,7,7,5,2037,13,0,PG13,117
+324,Haunted Whispers,Horror,18,96,10,5,3,1265,8,0,R,72
+325,Midnight Fear,Horror,19,91,10,5,2,1090,6,0,R,50
+326,Smart Crimes,Thriller,54,124,9,7,6,2196,19,0,R,162
+327,Dark Matter,SciFi,164,146,5,7,8,3224,66,0,PG13,446
+328,Nebula Wars,SciFi,214,151,5,10,10,3996,87,1,PG13,613
+329,Clown Town,Comedy,38,99,7,7,6,1880,13,0,PG13,97
+330,Blood Moon,Horror,27,101,10,6,4,1268,6,0,R,87
+331,Galactic Frontiers,SciFi,156,140,5,7,7,3130,63,0,PG13,426
+332,The Contract,Thriller,60,128,9,7,7,2425,23,1,R,178
+333,Deadly Intent,Thriller,67,129,9,8,6,2468,19,0,R,179
+334,The Last Letter,Romance,27,102,2,5,4,1216,8,0,PG13,76
+335,Final Reckoning,Action,144,125,6,8,8,3467,58,0,PG13,410
+336,Vortex Strike,Action,150,123,6,7,8,3426,55,0,PG13,419
+337,Chrono Nexus,SciFi,156,145,5,7,7,3408,65,0,PG13,425
+338,Celestial Voyage,SciFi,123,138,11,8,7,2765,41,0,PG13,305
+339,Urban Siege,Action,174,135,7,8,9,3707,68,1,PG13,508
+340,Haunted Whispers,Horror,18,99,10,4,3,1158,8,0,R,68
+341,Tiny Heroes,Animation,97,89,6,8,9,2856,39,0,G,313
+342,No Way Out,Thriller,62,125,9,8,7,2401,21,0,R,169
+343,Quantum Rift,SciFi,153,142,5,7,7,3134,64,0,PG13,390
+344,Pixie Parade,Animation,75,84,12,7,7,2607,30,0,G,274
+345,Animal Parade,Animation,77,87,7,6,8,2586,36,0,G,278
+346,Rainbow Quest,Animation,110,90,6,9,9,3185,48,1,G,372
+347,Joke Machine,Comedy,41,97,7,7,6,1941,10,0,PG13,108
+348,Quantum Rift,SciFi,197,142,5,9,10,4049,79,1,PG13,631
+349,Urban Siege,Action,178,131,6,8,8,3749,72,0,PG13,496
+350,Time Spiral,SciFi,164,143,5,9,9,3614,71,0,PG13,466
+351,Warpath,Action,148,124,6,8,8,3349,55,0,PG13,404
+352,Beyond the Stars,SciFi,212,152,5,10,10,4062,88,1,PG13,616
+353,The Final Act,Drama,61,151,3,7,7,1755,21,0,PG,96
+354,Crimson Strike,Action,180,133,6,8,7,3748,71,0,PG13,504
+355,Shadow Ops,Action,147,123,6,8,7,3441,58,0,PG13,427
+356,Funny Business,Comedy,41,101,7,6,5,1986,11,0,PG13,118
+357,Smart Crimes,Thriller,53,126,9,7,7,2240,18,0,R,149
+358,Battlefront Legacy,Action,146,125,6,7,8,3443,56,0,PG13,423
+359,The Haunting,Horror,17,97,10,5,4,1204,5,0,R,64
+360,Time Spiral,SciFi,183,149,5,9,8,3932,80,0,PG13,535
+361,Blood Moon,Horror,23,95,10,4,4,1184,8,0,R,51
+362,Chrono Nexus,SciFi,208,152,5,10,9,4085,86,1,PG13,623
+363,Time Spiral,SciFi,203,142,5,9,9,3866,79,1,PG13,627
+364,The Haunting,Horror,26,98,10,4,4,1112,5,0,R,59
+365,Laugh Riot,Comedy,42,101,7,6,5,1879,15,0,PG13,109
+366,Terror Night,Horror,19,94,10,4,2,1061,3,0,R,49
+367,Velvet Skies,Romance,28,101,2,6,4,1157,6,0,PG13,63
+368,Code Red,Action,217,147,6,9,9,4481,102,1,PG13,706
+369,Cosmic Drift,SciFi,161,143,5,7,8,3340,65,0,PG13,420
+370,Love's Promise,Romance,32,104,2,6,5,1483,10,0,PG13,82
+371,Iron Dominion,Action,159,131,5,8,7,3597,58,0,PG13,439
+372,Terminal Force,Action,167,131,6,9,8,3728,66,0,PG13,487
+373,Happy Tails,Animation,90,91,6,7,9,2925,39,0,G,316
+374,Evil Shadows,Horror,17,93,10,4,4,1085,5,0,R,60
+375,Enchanted Forest,Animation,93,94,12,7,8,3043,39,0,G,306
+376,Shadow Games,Thriller,68,129,9,8,6,2338,21,1,R,171
+377,Cosmic Drift,SciFi,188,147,5,9,9,4011,83,1,PG13,573
+378,Code Red,Action,150,125,6,7,8,3391,59,0,PG13,424
+379,Quantum Rift,SciFi,163,141,5,8,7,3280,66,0,PG13,442
+380,Quantum Rift,SciFi,199,143,5,9,9,3976,78,1,PG13,616
+381,Steel Horizon,Action,164,136,7,9,8,3875,68,1,PG13,493
+382,Forever Yours,Romance,28,104,4,6,5,1163,7,0,PG13,61
+383,Tiny Heroes,Animation,104,89,6,7,8,3096,49,0,G,341
+384,Nebula Wars,SciFi,162,143,5,7,8,3322,64,0,PG13,422
+385,Infinite Realms,SciFi,169,144,5,9,8,3516,68,0,PG13,465
+386,Cosmic Drift,SciFi,185,147,5,9,8,3925,81,0,PG13,531
+387,Terror Night,Horror,15,90,10,4,3,1056,7,0,R,42
+388,Starlight Odyssey,SciFi,158,142,5,7,7,3297,65,0,PG13,423
+389,The Hollow,Horror,20,92,10,5,3,1032,9,0,R,51
+390,Joke Machine,Comedy,36,97,7,6,5,1976,12,0,PG13,110
+391,Beyond the Stars,SciFi,192,149,5,9,10,4077,87,1,PG13,581
+392,Celestial Voyage,SciFi,213,153,5,9,9,4076,88,1,PG13,592
+393,Shadow Games,Thriller,60,122,9,8,6,2430,18,0,R,149
+394,Zero Hour,Action,174,134,6,8,7,3720,71,0,PG13,502
+395,Banana Split,Comedy,31,94,8,5,4,1434,10,0,PG13,71
+396,The Contract,Thriller,62,129,9,7,7,2506,17,0,R,183
+397,Dreamland Adventures,Animation,70,84,12,6,8,2540,28,0,G,263
+398,Code Red,Action,172,132,6,9,8,3719,66,0,PG13,507
+399,The Pranksters,Comedy,47,99,7,7,6,2083,14,0,PG13,120
+400,Love's Promise,Romance,28,103,4,6,4,1244,9,0,PG13,58
+401,Midnight Fear,Horror,20,95,10,5,3,1182,5,0,R,44
+402,The Gag Reel,Comedy,47,100,7,7,6,2124,15,0,PG13,113
+403,Crimson Strike,Action,165,129,6,9,8,3628,63,0,PG13,461
+404,Iron Dominion,Action,147,119,6,8,7,3450,50,1,PG13,439
+405,Love's Promise,Romance,25,100,8,6,4,1164,6,0,PG13,69
+406,Clown Town,Comedy,41,98,7,6,6,1836,13,0,PG13,113
+407,Whispers of Love,Romance,25,102,11,6,3,1164,7,0,PG13,73
+408,Beyond the Stars,SciFi,160,143,5,7,7,3173,64,0,PG13,434
+409,Haunted Whispers,Horror,17,93,10,5,2,1078,8,0,R,56
+410,Final Hour,Thriller,63,123,9,7,7,2337,19,0,R,174
+411,Velvet Skies,Romance,26,99,12,5,4,1104,7,0,PG13,53
+412,Banana Split,Comedy,44,99,7,6,5,1996,12,0,PG13,121
+413,Deadlock,Action,152,127,6,8,7,3578,60,0,PG13,441
+414,Battlefront Legacy,Action,152,126,6,8,7,3501,60,0,PG13,417
+415,Edge of Fear,Thriller,59,127,9,7,6,2593,18,0,R,157
+416,Battlefront Legacy,Action,179,133,7,8,9,3858,68,1,PG13,524
+417,Steel Horizon,Action,167,130,6,9,8,3635,66,0,PG13,483
+418,No Way Out,Thriller,73,119,8,9,8,2663,30,1,PG13,217
+419,Deadlock,Action,161,129,6,9,8,3651,64,0,PG13,450
+420,Toy Kingdom,Animation,77,84,7,7,7,2530,29,0,G,252
+421,Iron Dominion,Action,154,121,6,8,8,3519,50,1,PG13,457
+422,Iron Dominion,Action,201,141,6,10,10,4208,91,1,PG13,657
+423,Spring Fling,Romance,20,107,2,5,4,1210,7,0,PG13,66
+424,Funny Business,Comedy,47,102,7,6,6,2135,14,0,PG13,117
+425,Cartoon Carnival,Animation,92,90,6,8,8,2884,39,0,G,313
+426,Battlefront Legacy,Action,165,131,6,9,7,3611,64,0,PG13,485
+427,Blood Moon,Horror,20,97,10,5,4,1104,8,0,R,55
+428,Cursed Ground,Horror,22,94,10,5,3,1136,7,0,R,44
+429,Silent Pursuit,Thriller,61,122,9,7,6,2268,19,0,R,158
+430,Endless Embrace,Romance,30,101,2,5,3,1103,10,0,PG13,61
+431,The Laugh Track,Comedy,45,102,7,6,6,2159,14,0,PG13,121
+432,Stand-Up Life,Comedy,36,98,7,7,5,1964,14,0,PG13,112
+433,Nova Core,SciFi,167,143,5,9,9,3525,71,0,PG13,452
+434,Cosmic Drift,SciFi,160,144,5,8,7,3401,67,0,PG13,430
+435,Chrono Nexus,SciFi,151,141,5,7,8,3075,62,0,PG13,403
+436,Paris Nights,Romance,30,106,2,5,4,1460,9,0,PG13,87
+437,Cursed Ground,Horror,19,91,10,5,3,1103,6,0,R,50
+438,The Last Letter,Romance,26,100,12,5,4,1200,5,0,PG13,51
+439,The Heist,Thriller,59,123,9,8,7,2218,17,0,R,148
+440,Alien Protocol,SciFi,146,141,5,8,7,3135,62,0,PG13,394
+441,Tiny Heroes,Animation,80,85,12,7,8,2566,31,0,G,271
+442,Twilight Chase,Thriller,59,128,9,7,6,2394,21,1,R,190
+443,Dead Silence,Horror,28,97,10,4,3,1091,9,0,R,50
+444,Loving Again,Romance,25,104,2,6,4,1341,8,0,PG13,75
+445,Vortex Strike,Action,156,132,5,8,8,3582,59,0,PG13,428
+446,Dark Secrets,Thriller,71,116,8,8,7,2709,27,1,PG13,228
+447,Crimson Strike,Action,169,136,7,9,9,3808,66,1,PG13,503
+448,Alien Protocol,SciFi,139,142,5,8,7,2857,53,0,PG13,376
+449,True Devotion,Romance,29,107,2,6,5,1219,6,0,PG13,78
+450,Bubble Trouble,Animation,64,83,7,6,7,2336,26,0,G,238
+451,Warpath,Action,153,125,6,8,7,3487,58,0,PG13,435
+452,Code Red,Action,151,126,6,7,7,3482,59,0,PG13,428
+453,Final Hour,Thriller,53,122,9,8,7,2262,17,0,R,155
+454,Crimson Strike,Action,147,118,6,8,7,3472,49,1,PG13,449
+455,Fantasy Friends,Animation,94,88,6,8,8,2934,40,0,G,322
+456,Crimson Strike,Action,218,148,6,9,9,4509,99,1,PG13,700
+457,Final Reckoning,Action,152,120,6,8,8,3566,48,1,PG13,453
+458,Steel Horizon,Action,143,125,6,7,7,3417,55,0,PG13,404
+459,Seasons of Us,Romance,24,100,12,6,4,1091,6,0,PG13,73
+460,The Farewell,Drama,54,138,3,6,6,1576,17,0,PG,82
+461,Comic Storm,Comedy,34,97,7,6,4,1685,10,0,PG13,83
+462,The Heist,Thriller,67,124,9,8,7,2377,20,0,R,147
+463,Banana Split,Comedy,33,98,7,6,4,1700,9,0,PG13,85
+464,Galactic Frontiers,SciFi,195,143,5,10,9,4046,77,1,PG13,626
+465,Time Spiral,SciFi,143,144,5,7,7,3070,61,0,PG13,383
+466,Zero Hour,Action,143,123,6,7,7,3484,58,0,PG13,401
+467,Dark Secrets,Thriller,63,129,9,7,6,2356,21,1,R,170
+468,Dark Secrets,Thriller,64,124,9,8,6,2453,20,0,R,170
+469,Deadlock,Action,166,128,6,9,7,3712,64,0,PG13,489
+470,Quantum Rift,SciFi,164,145,5,7,8,3235,66,0,PG13,421
+471,Steel Horizon,Action,158,131,5,9,7,3567,62,0,PG13,433
+472,Spring Fling,Romance,33,103,2,5,4,1554,10,0,PG13,78
+473,Hearts Apart,Romance,25,104,8,6,4,1267,9,0,PG13,76
+474,The Laugh Track,Comedy,39,99,7,6,6,1933,13,0,PG13,117
+475,Starfall Dominion,SciFi,168,146,5,8,9,3537,70,0,PG13,461
+476,Chrono Nexus,SciFi,162,146,5,8,8,3234,66,0,PG13,439
+477,Laugh Riot,Comedy,35,97,7,5,4,1655,9,0,PG13,90
+478,Blackout,Thriller,67,118,8,9,8,2682,27,1,PG13,201
+479,Winter Hearts,Romance,29,107,8,5,5,1274,7,0,PG13,76
+480,Vortex Strike,Action,144,125,6,8,8,3472,60,0,PG13,401
+481,Nebula Wars,SciFi,170,144,5,9,9,3664,71,0,PG13,468
+482,The Heist,Thriller,69,128,9,7,6,2397,22,1,R,185
+483,Terminal Force,Action,161,129,6,8,8,3690,64,0,PG13,474
+484,Steel Horizon,Action,159,131,5,8,7,3580,62,0,PG13,436
+485,Starlight Odyssey,SciFi,206,152,5,9,9,4116,88,1,PG13,611
+486,Starfall Dominion,SciFi,153,140,5,8,7,3138,65,0,PG13,414
+487,Blood Moon,Horror,22,94,10,5,4,1186,8,0,R,51
+488,Crimson Eyes,Horror,16,90,10,4,2,980,8,0,R,50
+489,Joke Machine,Comedy,37,98,7,6,4,1790,13,0,PG13,80
+490,Happy Tails,Animation,73,83,7,7,7,2475,29,0,G,279
+491,Loving Again,Romance,22,98,12,6,3,1157,8,0,PG13,62
+492,Deadly Intent,Thriller,56,125,9,7,6,2187,19,0,R,134
+493,The Laugh Track,Comedy,40,99,7,6,6,1857,14,0,PG13,101
+494,Love's Promise,Romance,37,111,2,6,4,1350,10,0,PG13,95
+495,Celestial Voyage,SciFi,209,153,5,9,10,4170,87,1,PG13,628
+496,Autumn Embrace,Romance,27,112,2,7,5,1320,13,0,PG13,85
+497,The Last Letter,Romance,31,107,2,6,5,1228,7,0,PG13,100
+498,Cartoon Carnival,Animation,92,90,6,7,9,2933,39,0,G,313
+499,Funny Business,Comedy,41,100,7,7,6,1957,13,0,PG13,104
+500,Blackout,Thriller,63,125,9,7,6,2317,21,1,R,187
